@@ -5,10 +5,7 @@ __pycache__/
 models/*.task
 outputs/
 data/
-<<<<<<< HEAD
-=======
 *Zone.Identifier
 sessions/
 pog/sessions/
->>>>>>> 755941d (Evaluator window, auto post-processing, trail maps and session report)
 .DS_Store
