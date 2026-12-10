@@ -481,6 +481,15 @@ def runSession():
         }, infoFile, indent=2)
     print(f"saved -> {sessionFolder}")
 
+        #---- after-session products: trail maps + per-page report (results/<session>/) ----
+    #the raw data is already saved above, so a problem here can never lose the session
+    try:
+        import PoG3_post
+        PoG3_post.main(sessionFolder)
+    except Exception as problem:
+        print(f"post-processing didn't run ({problem}). The session is saved; run it by hand:\n"
+              f"    python PoG3_post.py {sessionFolder}")
+
 
 if __name__ == "__main__":
     runSession()
